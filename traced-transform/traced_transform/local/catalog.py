@@ -24,7 +24,6 @@ INPUTS: list[tuple[str, str, str, list[str]]] = [
     ("maltego.Alias", "username", "alias", ["breaches", "stealers", "online", "all"]),
     ("maltego.PhoneNumber", "phone", "phone", ["breaches", "stealers", "online", "all"]),
     ("maltego.Person", "name", "person", ["breaches", "stealers", "online", "all"]),
-    ("maltego.Domain", "domain", "domain", ["stealers"]),
 ]
 
 #: the brand's own entity types: suffix, value property, display names, description

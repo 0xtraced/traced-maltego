@@ -10,7 +10,6 @@ All transforms are in the **Traced** set and end in `[Traced]`.
 | Alias (username) | ✓ | ✓ | ✓ | ✓ |
 | Phone Number | ✓ | ✓ | ✓ | ✓ |
 | Person (name) | ✓ | ✓ | ✓ | ✓ |
-| Domain | | ✓ | | |
 
 | Transform | Searches | Typical time |
 |---|---|---|

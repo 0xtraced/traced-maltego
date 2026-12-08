@@ -46,8 +46,7 @@ Yes, as on your plate: each leaked password is a **Password** entity linked to e
 was found in, so reuse stands out. Where the website masks secrets, they are masked in Maltego too.
 
 **Can I search IP addresses or domains for breaches?**
-IP addresses: no. Domains: **To Stealer Logs** finds infected computers with saved logins for
-the domain.
+Not for now: searches run on emails, usernames, phone numbers and names.
 
 **Is the transform server open source?**
 No. This repository holds the documentation, support and the installed version's package.

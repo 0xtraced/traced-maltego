@@ -95,7 +95,7 @@ Step by step, Windows / macOS / Linux: [docs/installed.md](docs/installed.md).
 | Transform | Runs on | Finds |
 |---|---|---|
 | **To Breaches** | Email · Alias · Phone · Person | breached and leaked databases |
-| **To Stealer Logs** | Email · Alias · Phone · Person · Domain | infostealer infections and leaked URL · login · password combos |
+| **To Stealer Logs** | Email · Alias · Phone · Person | infostealer infections and leaked URL · login · password combos |
 | **To Online Accounts** | Email · Alias · Phone · Person | accounts registered on online services (live check) |
 | **Everything** | Email · Alias · Phone · Person | all three at once |
 | **To Breach Page** | Data Breach | the breach in the free breach directory (free) |

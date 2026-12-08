@@ -2,6 +2,11 @@
 
 After an update, click **Update** on the Traced tile in Maltego's Data Hub.
 
+## 1.2.3
+
+- **Installed version 0.1.3**: the Domain → To Stealer Logs transform is removed; domain searches
+  aren't offered for now. Run setup again and import the new .mtz file.
+
 ## 1.2.2
 
 - **Installed version 0.1.2**:

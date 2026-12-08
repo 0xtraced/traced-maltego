@@ -11,8 +11,8 @@ with the **˅** next to *"MALTEGO DATA HUB PARTNERS"*. It isn't *New Local Trans
 **The Traced transforms don't show when I right-click**
 - Check the Traced tile in the Data Hub says *Installed*; if not, click **Install**.
 - Click **Update** on the tile to fetch the latest transforms.
-- Transforms appear only on supported entities: Email Address, Alias, Phone Number, Person,
-  Domain (Stealer Logs) and Data Breach (Breach Page).
+- Transforms appear only on supported entities: Email Address, Alias, Phone Number, Person
+  and Data Breach (Breach Page).
 
 **"Seed URL is not from a domain allowed on this Maltego Plan"**
 Your Maltego plan doesn't accept custom transform seeds (the free Community Edition and some
