@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traced-transform"
+version = "0.1.2"
+description = "Maltego transforms: data breaches, stealer logs and online accounts"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["maltego", "osint", "transforms", "data breaches", "stealer logs"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.25"]
+
+[project.scripts]
+traced-transform = "traced_transform.local.cli:main"
+
+[tool.setuptools]
+packages = ["traced_transform", "traced_transform.local", "traced_transform.icons.sizes"]
+
+[tool.setuptools.package-data]
+"traced_transform.icons.sizes" = ["*.png"]
+
+[project.urls]
+Homepage = "https://traced.sh"
+Documentation = "https://github.com/0xtraced/traced-maltego/blob/main/docs/installed.md"
+Source = "https://github.com/0xtraced/traced-maltego"
+Issues = "https://github.com/0xtraced/traced-maltego/issues"
+Changelog = "https://github.com/0xtraced/traced-maltego/blob/main/CHANGELOG.md"
